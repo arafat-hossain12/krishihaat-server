@@ -2,9 +2,9 @@
 
 REST API for **KrishiHaat**, a farm-to-home harvest pre-order platform for Bangladesh. Verified farmer groups (operators) list upcoming harvest batches, buyers pre-order kilograms and pay online in BDT through the SSLCommerz sandbox.
 
-- **Live API:** https://krishihaat-server.onrender.com *(update after deploy)*
+- **Live API:** https://rakib-krishihaat-api.onrender.com *(update after deploy)*
 - **Client repo:** https://github.com/arafat-hossain12/krishihaat-client
-- **Live site:** https://krishihaat-client.vercel.app *(update after deploy)*
+- **Live site:** https://krishihaat-six.vercel.app
 
 ## Admin credentials
 Admin Email: `ahrakib3@gmail.com`  ·  Password: `Ahmed12`
